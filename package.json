@@ -1,0 +1,16 @@
+{
+  "name": "tablelist-pro-mvp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A dependency-free MVP for curated professional dinners and business-social matching.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "check": "node --check server.js",
+    "smoke": "node scripts/smoke-test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
